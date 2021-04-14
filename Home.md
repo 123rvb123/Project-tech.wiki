@@ -1,1 +1,1 @@
-Welcome to the hello-world wiki!
+Hier kan ik mijn research en bevindingen documenteren.
