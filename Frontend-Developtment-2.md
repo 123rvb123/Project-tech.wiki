@@ -1,11 +1,11 @@
-# Progressive Enhancement
+## Progressive Enhancement
 
 
-# Scope
+## Scope
 
 
-# Closure
+## Closure
 
 
-# Hoisting
+## Hoisting
 
