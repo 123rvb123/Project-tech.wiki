@@ -24,3 +24,16 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent pretium suscip
 > Wat is Hoisting?
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent pretium suscipit velit. Ut urna massa, sodales a sollicitudin quis, elementum vitae purus. Suspendisse ultrices ligula nunc. Nulla interdum commodo quam, vel maximus nibh placerat id. Proin a nisl
+
+## APA
+
+* Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement#:%7E:text=Progressive%20enhancement%20is%20a%20strategy,Internet%20connection%20of%20the%20user.
+
+* Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+* Ontwikkelen met progressive enhancement · Fronteers. (2015, 18 mei). Fronteers.nl. https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+
+
+
+
+
