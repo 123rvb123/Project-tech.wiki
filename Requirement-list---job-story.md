@@ -10,5 +10,4 @@ Gebruikerseisen:
 
 Ontwerpeisen:
 * Desktop design
-* Heeft te maken met het doelgroep
-* 
+* Heeft te maken met de doelgroep
