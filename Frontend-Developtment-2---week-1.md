@@ -8,6 +8,27 @@ Het belangrijke hiervan is dat het iedereen toegang geeft tot de basis content e
 In een notendop, het geeft ons een basisgebruikerservaring en compatibiliteit tussen browsers om stabiliteit te garanderen.
 
 
+# Chapter 4: Data Structures: Object and Arrays
+### Arrays
+
+### Properties
+
+### Methods
+
+### Objects
+
+### Array loops
+
+### Math Object
+
+### JSON
+
+
+
+
+
+
+
 ## Scope
 > Wat is Scope?
 
