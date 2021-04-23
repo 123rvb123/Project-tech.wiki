@@ -24,8 +24,41 @@ console.log(listOfNumbers[0]);
 ```
 
 ### Properties
+Dit zijn twee voorbeelden van properties
+```
+myString.length
+Math.max
+```
+Length is voor de lengte van de value en Max staat voor maximum van de value.
+Bijna alle JavaScript values hebben properties, behalve "null" en "undefined".
+
+De twee meest voorkomende manieren om toegang tot een property te krijgen zijn value.x of value[x] (punt of bracket)
+
+.x werkt niet op nummers en ongeldige bindingsnamen, dan moet je ze tussen brackets plaatsen.
+
+Om de lengte van een array te vinden typ je 
+```
+array.length
+```
 
 ### Methods
+Elke string heeft een toUpperCase & toLowerCase property.
+
+```
+let sequence = [1, 2, 3];
+sequence.push(4);
+sequence.push(5);
+console.log(sequence);
+// → [1, 2, 3, 4, 5]
+console.log(sequence.pop());
+// → 5
+console.log(sequence);
+// → [1, 2, 3, 4]
+```
+
+**Push** voegt waarde toe aan het eind, **Pop** verwijderd laatste waarde zoals te zien in het voorbeeld
+
+
 
 ### Objects
 
