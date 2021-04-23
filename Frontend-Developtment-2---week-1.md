@@ -10,6 +10,18 @@ In een notendop, het geeft ons een basisgebruikerservaring en compatibiliteit tu
 
 # Chapter 4: Data Structures: Object and Arrays
 ### Arrays
+Met arrays kan je meerdere waarde opslaan. Met een string kan dit niet. Door het in een array te zetten hoef je het niet te converteren. Het eerste index van een array is 0. Het is op te halen met 
+```
+listOfNumbers[0]
+```
+Zo kan een array er bijvoorbeeld uit zien
+```
+let listOfNumbers = [2, 3, 5, 7, 11];
+console.log(listOfNumbers[2]);
+// → 5
+console.log(listOfNumbers[0]);
+// → 2
+```
 
 ### Properties
 
