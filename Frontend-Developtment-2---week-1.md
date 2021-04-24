@@ -86,6 +86,7 @@ Het lijkt hetzelfde als het schrijven van arrays & objects, alleen moeten proper
   "events": ["work", "touched tree", "pizza", "running"]
 }
 ```
+met **JSON.stringify** en **JSON.parse** kan je data naar en van dit formaat converteren.
 
 
 
