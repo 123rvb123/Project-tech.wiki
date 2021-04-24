@@ -61,6 +61,17 @@ console.log(sequence);
 
 
 ### Objects
+Values van het type "object" zijn willekeurige collecties van properties. Een manier is om accolades te gebruiken
+```
+let day1 = {
+  squirrel: false,
+  events: ["work", "touched tree", "pizza", "running"]
+  age: 43
+};
+```
+In de accolades is er een lijst van properties die gescheiden zijn door komma's. 
+
+Met de **delete ** operater verwijder je een property uit een object. Met de **in** operator kan je zien of het object een property heeft met die naam.
 
 ### Array loops
 
