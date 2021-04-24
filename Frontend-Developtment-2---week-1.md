@@ -78,7 +78,14 @@ Met de **delete ** operater verwijder je een property uit een object. Met de **i
 ### Math Object
 
 ### JSON
-
+JSON staat voor JavaScript Object Notation. Het wordt gebruikt als data storage en communicatie middel voor het heb. 
+Het lijkt hetzelfde als het schrijven van arrays & objects, alleen moeten properties bij JSON met dubbele quotes.
+```
+{
+  "squirrel": false,
+  "events": ["work", "touched tree", "pizza", "running"]
+}
+```
 
 
 
