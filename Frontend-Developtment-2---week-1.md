@@ -8,6 +8,9 @@ Het belangrijke hiervan is dat het iedereen toegang geeft tot de basis content e
 In een notendop, het geeft ons een basisgebruikerservaring en compatibiliteit tussen browsers om stabiliteit te garanderen.
 
 
+***
+
+
 # Chapter 4: Data Structures: Object and Arrays
 ### Arrays
 Met arrays kan je meerdere waarde opslaan. Met een string kan dit niet. Door het in een array te zetten hoef je het niet te converteren. Het eerste index van een array is 0. Het is op te halen met 
@@ -87,7 +90,7 @@ met **JSON.stringify** en **JSON.parse** kan je data naar en van dit formaat con
 
 
 
-
+***
 
 ## Scope
 > Wat is Scope?
