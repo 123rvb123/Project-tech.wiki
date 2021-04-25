@@ -127,6 +127,12 @@ Alle element nodes hebben een getElementsByTagName methodem deze haalt alle elem
 
 Als je een specifieke single node wilt ophalen, geef je het een ID attribute en gebruik je document.getElementById.
 
+### Query Selectors
+Met de querySelectorAll methode krijg je een NodeList terug met alle elementen die hier mee matchen. 
+
+### Samenvatting
+De amnier waarop een document wordt weergeven, kan beinvloed worden door opmaak. Zowel door stijlen aan knooppunten te koppelen en regels te definiëren. Er zijn veel verschillende style properties zoals kleur of weergave. JavaScript kan de stijl van een element rechtstreekcs manipuleren via de style property. 
+
 
 
 ***
