@@ -109,7 +109,15 @@ Programma's downloaden kan gevaarlijk zijn. Web browsen limiteert wat JavaScript
 
 ***
 # Chapter 14: The Document Object Model
-###
+### Document structure
+Je kan een HTML docuement zien als een set van boxes in elkaar. Voor elke box, is er een object. Alles bij elkaar heet het Document Object Model. 
+
+### Trees
+Een datastructuur is een "tree" wanneer het een takken structuur bezit en een goed gedefinieerde "root" heeft. Bomen komen vaak terug in computer science. Het structuur van een document bestaat uit HTML tags. Deze kunnen "child nodes" hebben. Een voorbeeld hiervan is docuement.body. Soms kunnen deze kinderen hebben zoals stukjes text of comment nodes. 
+
+Elke DOM node object heeft een nodeType property. Deze heeft een code (nummer) dat aangeeft welke type node het is. Eleemnten hebben code 1 ook wel (Node.TEXT_NODE). Comments hebben code 8 ook wel (Node.COMMENT_NODE).
+
+### The standard
 
 
 ***
