@@ -117,7 +117,16 @@ Een datastructuur is een "tree" wanneer het een takken structuur bezit en een go
 
 Elke DOM node object heeft een nodeType property. Deze heeft een code (nummer) dat aangeeft welke type node het is. Eleemnten hebben code 1 ook wel (Node.TEXT_NODE). Comments hebben code 8 ook wel (Node.COMMENT_NODE).
 
-### The standard
+### Finding Elements
+Het is niet handing om bijvoorbeeld te zeggen pak de second child van de 6e child van de document body. Het is handiger om te zeggen, pak de eerste link in het docuement. Dit kan bijvoorbeeld zo 
+```
+let link = document.body.getElementsByTagName("a")[0];
+console.log(link.href);
+```
+Alle element nodes hebben een getElementsByTagName methodem deze haalt alle elementel op met het tag naam die hieronder staan. 
+
+Als je een specifieke single node wilt ophalen, geef je het een ID attribute en gebruik je document.getElementById.
+
 
 
 ***
