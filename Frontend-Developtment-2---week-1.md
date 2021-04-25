@@ -86,6 +86,16 @@ Het lijkt hetzelfde als het schrijven van arrays & objects, alleen moeten proper
 }
 ```
 met **JSON.stringify** en **JSON.parse** kan je data naar en van dit formaat converteren.
+***
+
+# Chapter 13: JavaScript and the Browser
+###
+Computer netwerken bestaan sinds de 1950s. Het begon allemaal met een kabel van een naar de andere computer. Maar wat als computers over de hele wereld verbonden waren? Deze visie begon rond 1980. Het resultaat heet het Internet. Een **netwerk protocol** is een stijl van communicatie over een netwerk. Er zijn protocols voor het verzenden van mails en bijvoorbeeld delen van bestanden. Zo is HTTP (Hypertext Transfer Protocol) ook een netwerk protocol. 
+
+### TCP (Transmission Control Protocol)
+Een computer moet wachten of luisteren totdat een andere computer er tegen praat. Voor verschillende communicatiemiddelen op een machine, moet elke luisteraar een verschillende port hebben. SMTP protocol is bijv. op port 25. Een andere computer kan dan connectie maken via dat specifieke poort. Het luisterende computer is de **server**. De computer die aan het connecten is, is de **client**
+
+### Het Web
 
 
 
