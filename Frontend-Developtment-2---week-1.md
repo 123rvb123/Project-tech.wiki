@@ -107,7 +107,9 @@ Met een <script> tag kan je Javascript toevoegen aan een HTML document. Inline J
 ### Sandbox
 Programma's downloaden kan gevaarlijk zijn. Web browsen limiteert wat JavaScript kan doen, zodat het niet naar bestanden in je computer kunt kijken of aanpassen. Het isoleren van een programming omgeving is **sandboxing**. De betekenis hierachter is het onschadelijk spelen in een zandbak. Het is moeilijk om genoeg informatie vrij te geven om zo wel goede functionaliteiten aan te bieden.
 
-
+***
+# Chapter 14: The Document Object Model
+###
 
 
 ***
