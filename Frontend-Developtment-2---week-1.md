@@ -96,6 +96,16 @@ Computer netwerken bestaan sinds de 1950s. Het begon allemaal met een kabel van 
 Een computer moet wachten of luisteren totdat een andere computer er tegen praat. Voor verschillende communicatiemiddelen op een machine, moet elke luisteraar een verschillende port hebben. SMTP protocol is bijv. op port 25. Een andere computer kan dan connectie maken via dat specifieke poort. Het luisterende computer is de **server**. De computer die aan het connecten is, is de **client**
 
 ### Het Web
+Het "WWW" is een set van protocols en formats dat ons web pagina's laat bezoeken. Om aan het web mee te doen, moet je een machine hebben die luisterd naar port 80, zodat andere computers om documenten kunnen vragen. Elk document heet een **URL** (Uniform Resource Locator). Wanneer je verbinding hebt met het internet krijg je een IP adres. Websites zijn normaal ook IP adressen, maar om het makkelijker te maken zijn het namen.
+
+### HTML (Hypertext Markup Language)
+HTML document heeft text, tags, structuur aan text, links, paragraven en headings. Het document begin je met <!doctype html> hierdoor weet de browser dat het moderne HTML is, inplaats van verschillende dialecten van vroeger. HTML is vrij vergevend, als je bijv. de body of head vergeet, kan de browser het nog steeds lezen.
+
+### HTML en Javscript
+Met een <script> tag kan je Javascript toevoegen aan een HTML document. Inline JavaScript is niet aangeraden.
+
+### Sandbox
+Programma's downloaden kan gevaarlijk zijn. Web browsen limiteert wat JavaScript kan doen, zodat het niet naar bestanden in je computer kunt kijken of aanpassen. Het isoleren van een programming omgeving is **sandboxing**. De betekenis hierachter is het onschadelijk spelen in een zandbak. Het is moeilijk om genoeg informatie vrij te geven om zo wel goede functionaliteiten aan te bieden.
 
 
 
