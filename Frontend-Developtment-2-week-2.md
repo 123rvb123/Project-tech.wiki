@@ -27,6 +27,11 @@ De **Event object** houdt meer informatie over een event. Zo kan je bijvoorbeeld
       console.log("Middle button");
 ```
 
+### Propagation
+Met de meeste event types, zien handlers met nodes & children ook welke events gebeuren bij de children. Eventh handlers op een paragraaf zien ook een click event. Als de paragraf en button beide een handler hebben, mag de meest specifieke, eerst gaan. 
+
+Met de **stopPropagation** methode, zorg je ervoor dat andere het event ook zien. Dit kan handig zijn wanneer je bijvoorbeeld een button in een andere clickable element hebt, en je niet wilt dat de button ook het clickable element indrukt. 
+
 
 
 https://en.wikipedia.org/wiki/Polling_(computer_science)
