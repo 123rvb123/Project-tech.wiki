@@ -22,3 +22,5 @@ Hierdoor kan je elementen van statische pagina's hergebruiken, terwijl je dynami
 > The Handlebars engine allows you to build semantic templates similar to Mustache templates. In most cases, you can use Mustache and Handlebars templates in place of each other, however there are some exceptions as well. The Handlebars syntax is a superset of Mustache. It extends the Mustache syntax with some extra features that make template creation easier.
 
 > With Handlebars, you can use nested paths while Mustache only supports simple paths. The Block Expression feature enables you to create helpers that call your template in different contexts. You can also pass literal values to helpers as arguments, including strings, numbers, boolean values, null, and undefined. According to performance tests, the current version of Handlebars (Handlebars 4) is 5 to 7 times faster than its Mustache equivalent.
+
+bron: https://www.developerdrive.com/best-javascript-templating-engines/
