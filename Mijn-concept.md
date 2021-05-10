@@ -10,3 +10,4 @@ Ik ken bijna geen mensen die MMA kijken, dus kan het jammer zijn om het er met n
 
 ### Wat doet het project? 
 Met deze app wil ik dat mensen die fan zijn van MMA samenbrengen, en hiervan een community maken. Dit is zodat deze mensen hun interesse, ideeën, verwachtingen en discussies samen met elkaar kunnen delen.
+
