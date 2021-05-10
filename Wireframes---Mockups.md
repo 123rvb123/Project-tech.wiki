@@ -4,9 +4,9 @@ Dit zijn de wireframes/mockups van mijn concept dat ik gemaakt heb. Het zijn for
 
 Daarnaast is er een scherm waarbij de gebruiker de nieuwe gebruikers kan zien. De gebruiker kan op een van deze accounts klikken om te zien wat zijn of haar interesses zijn qua MMA vechters, en zo chatten met elkaar over upcoming events, of events die al zijn geweest.
 
-![1](https://imgur.com/6aoc1Zj)
-![2](https://imgur.com/J9Yh1ye)
-![3](https://imgur.com/Tvecw26)
+![1](https://i.imgur.com/6aoc1Zj.png)
+![2](https://i.imgur.com/J9Yh1ye.png)
+![3](https://i.imgur.com/Tvecw26.png)
 
 
 
