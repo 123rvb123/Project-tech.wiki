@@ -28,6 +28,18 @@ Een repository clonen kan zo: `git clone https://gitlab.com/gitlab-tests/sample-
 
 Wanneer je bestanden in een lokale folder hebt, en je naar het een repository wilt veranderen, moet je de folder initializeren door de `git init` command. Dit verteld Git om te beginnen met tracken als repository. Deze command maakt een .git folder in je directory dat git records en configuratie bestanden aanmaakt. 
 
+> git status
+
+Zo kun je kijken of bestanden nog verwerkt moeten worden
+
+> git add
+
+Alle bestanden naar de staging state omzetten. 
+
+> git commit -m "opmerking"
+
+De staged file committen naar github.
+
 
 
 
