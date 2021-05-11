@@ -54,4 +54,5 @@ Een redelijk gecompliceerde website kan 10 tot 200 resources bevatten. Om dit sn
 ### Fetch
 De interface waardoor Javascript, HTTP requests kan maken betekent ***fetch***. Fetch gebruikt de GET methode en vraagt niet om een body. 
 
-
+### Focus
+Met de focus methode kan je kiezen welke velden keyboard focus krijgen. Dit houdt in wanneer je op een element drukt, dat deze actief wordt. Je kan bijvoorbeeld alleen typen in een tekstveld als deze fgefocussed is. Bij een select menu kan je met de pijltjes door de selectie heen gaan. Dit kan veranderd worden met Javascript ***focus*** en ***blur*** methodes. 
