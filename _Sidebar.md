@@ -12,6 +12,7 @@
 ## Research
 * [Template Engines](https://github.com/123rvb123/Project-tech/wiki/Template-engines)
 * [Hoe werkt git?](https://github.com/123rvb123/Project-tech/wiki/Hoe-werkt-git%3F)
+* [EJS](https://github.com/123rvb123/Project-tech/wiki/EJS)
 ## Concept
 * [Job stories & gekozen job story](https://github.com/123rvb123/Project-tech/wiki/Job-stories)
 * [Requirement list](https://github.com/123rvb123/Project-tech/wiki/Requirement-list---job-story)
