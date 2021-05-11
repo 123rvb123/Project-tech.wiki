@@ -15,3 +15,21 @@ let greaterThan10 = greaterThan(10);
 console.log(greaterThan10(11));
 // → true
 ```
+
+### Filtering arrays
+Om te zien welke scripts in de data set in gebruik zijn, is de volgende code handig. Het filtert de elementen in een array die geen test passeren. 
+```
+function filter(array, test) {
+  let passed = [];
+  for (let element of array) {
+    if (test(element)) {
+      passed.push(element);
+    }
+  }
+  return passed;
+}
+
+console.log(filter(SCRIPTS, script => script.living));
+// → [{name: "Adlam", …}, …]
+```
+Deze filter functie, verwijdert niet elementen van de array maar maakt nieuwe arrays alleen met de elementen die door de test heenkomen. Deze functie is ***pure*** wat betekent dat het niet de array aangepast die toegewezen is.
