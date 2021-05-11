@@ -40,6 +40,18 @@ Alle bestanden naar de staging state omzetten.
 
 De staged file committen naar github.
 
+### Remote repositories
+
+> git remote -v
+
+Om lokale repositories te vinden
+
+### Branching
+Als je code aan een project wilt toevoegen, maar je niet zeker weet of het werkt, is het een goed idee om te 
+> branchen
+
+Hiermee maak je een kopie van alle files op het moment dat je branched. Je kan doen met de code wat je wilt in de branch, zonder de main branch aan te passen. Wanneer je klaar bent om de veranderingen door te pushen, kan je je branch samenvoegen met de default branch. (master)
+
 
 
 
