@@ -1,6 +1,8 @@
 ### Git
 Git is een open-source distributed version control systeem gemaakt om kleine tot erg grote projecten te beheren. 
 
+___
+
 ### Git termen
 ***Namespace***
 Is een username of en groepnaam.
@@ -15,6 +17,8 @@ Met downloaden maak je een kopie van een repository. Clonen is hetzelfde als dow
 Als je een lokale kopie van een repository hebt, en je hebt veranderingen gemaakt kan je de veranderingen uploaden naar github. Dit heet ook wel ***pushing*** naar github, die doe je met de command `git push`.
 
 Je kan de nieuwe veranderingen doorsturen met `git pull`. (Dit is handig om altijd te doen wanneer je begint met een project, om alle veranderingen te krijgen van gebruikers, sinds de laatste keer dat je gecloned hebt.
+
+___
 
 
 
