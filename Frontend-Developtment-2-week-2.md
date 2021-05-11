@@ -43,3 +43,5 @@ https://en.wikipedia.org/wiki/Polling_(computer_science)
 # Chapter 18: HTTPL and Forms
 ### De protocol
 Het eerste wat gebeurd als je een link typt in je browser, is dat de browser het adres van de server opzoekt van de link en probeert hierna een TCP connectie hiermee te maken op poort 80, de standaard poort voor HTTP traffic. 
+
+De informatie die de client verstuurd heet een ***request***. Het begint met deze lijn ``` GET /18_http.html HTTP/1.1 ```.  Het eerste woord is de methode, ***GET*** betekent dat je wat wilt krijgen. Andere methodes zijn ***DELETE*** om te verwijderen, ***PUT*** om te maken of vervangen, en ***POST*** om informatie naartoe te verzenden. 
