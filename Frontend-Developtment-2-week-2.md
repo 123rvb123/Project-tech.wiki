@@ -45,3 +45,13 @@ https://en.wikipedia.org/wiki/Polling_(computer_science)
 Het eerste wat gebeurd als je een link typt in je browser, is dat de browser het adres van de server opzoekt van de link en probeert hierna een TCP connectie hiermee te maken op poort 80, de standaard poort voor HTTP traffic. 
 
 De informatie die de client verstuurd heet een ***request***. Het begint met deze lijn ``` GET /18_http.html HTTP/1.1 ```.  Het eerste woord is de methode, ***GET*** betekent dat je wat wilt krijgen. Andere methodes zijn ***DELETE*** om te verwijderen, ***PUT*** om te maken of vervangen, en ***POST*** om informatie naartoe te verzenden. 
+
+### Browsers en HTTP
+Een redelijk gecompliceerde website kan 10 tot 200 resources bevatten. Om dit snel op te halen worden er meerdere GET requests tegelijk aangevraagd.
+
+***Get*** moet gebruikt worden voor requests die vragen om informatie. Requests dat wat veranderen op de server, zoals het maken van een account of het posten van een bericht moet met andere methodes zoals bijvoorbeeld ***POST***. 
+
+### Fetch
+De interface waardoor Javascript, HTTP requests kan maken betekent ***fetch***. Fetch gebruikt de GET methode en vraagt niet om een body. 
+
+
