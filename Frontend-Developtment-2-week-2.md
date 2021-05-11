@@ -56,3 +56,6 @@ De interface waardoor Javascript, HTTP requests kan maken betekent ***fetch***. 
 
 ### Focus
 Met de focus methode kan je kiezen welke velden keyboard focus krijgen. Dit houdt in wanneer je op een element drukt, dat deze actief wordt. Je kan bijvoorbeeld alleen typen in een tekstveld als deze fgefocussed is. Bij een select menu kan je met de pijltjes door de selectie heen gaan. Dit kan veranderd worden met Javascript ***focus*** en ***blur*** methodes. 
+
+### Storing data client-side
+Met ***localStoage*** kan je data op een pagina houden, dat wanneer je de pagina reload het blijft staan (wordt niet opgeslagen op een server), maar als de pagina afgesloten wordt is de data weg. Browsers geven een limiet aan hoeveel data in de localStorage bewaard kan worden. 
