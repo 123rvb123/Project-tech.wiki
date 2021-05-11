@@ -41,3 +41,5 @@ https://en.wikipedia.org/wiki/Polling_(computer_science)
 
 
 # Chapter 18: HTTPL and Forms
+### De protocol
+Het eerste wat gebeurd als je een link typt in je browser, is dat de browser het adres van de server opzoekt van de link en probeert hierna een TCP connectie hiermee te maken op poort 80, de standaard poort voor HTTP traffic. 
