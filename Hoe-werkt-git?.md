@@ -65,6 +65,4 @@ Zo kun je naar een andere branch gaan, verander "master" met de branch naam waar
 Zo kan je de verschillen zien tussen je lokale repository versie en de repository die je gecloned of gepulled hebt.
 
 
-
-
-https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html
+G. (z.d.). Start using git on the command line. Gitlab. Geraadpleegd op 2 mei 2021, van https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html
