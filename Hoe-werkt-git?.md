@@ -30,15 +30,17 @@ Wanneer je bestanden in een lokale folder hebt, en je naar het een repository wi
 
 > git status
 
-Zo kun je kijken of bestanden nog verwerkt moeten worden
+Zo kun je kijken of bestanden nog verwerkt moeten worden en de status van de veranderingen.
 
-> git add
+> git add <file-name OR folder-name>
 
 Alle bestanden naar de staging state omzetten. 
 
-> git commit -m "opmerking"
+> git commit -m "opmerking waar je uitlegt waar de commit voor is"
 
 De staged file committen naar github.
+
+___
 
 ### Remote repositories
 
@@ -46,11 +48,21 @@ De staged file committen naar github.
 
 Om lokale repositories te vinden
 
+___
+
 ### Branching
 Als je code aan een project wilt toevoegen, maar je niet zeker weet of het werkt, is het een goed idee om te 
 > branchen
 
 Hiermee maak je een kopie van alle files op het moment dat je branched. Je kan doen met de code wat je wilt in de branch, zonder de main branch aan te passen. Wanneer je klaar bent om de veranderingen door te pushen, kan je je branch samenvoegen met de default branch. (master)
+
+> git checkout master
+
+Zo kun je naar een andere branch gaan, verander "master" met de branch naam waar je naartoe wilt. 
+
+> git diff
+
+Zo kan je de verschillen zien tussen je lokale repository versie en de repository die je gecloned of gepulled hebt.
 
 
 
