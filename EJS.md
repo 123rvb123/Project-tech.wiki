@@ -4,4 +4,5 @@ EJS Staat voor Embedded Javascript. EJS is een template system. Je definieert HT
 ### Bronnen
 Embedded JavaScript templating. (z.d.). EJS. Geraadpleegd op 7 mei 2021, van https://ejs.co/
 C.H.I. (2020, 28 december). Using EJS with Express. Github. https://github.com/mde/ejs/wiki/Using-EJS-with-Express
+
 Tanoli, S. T. (z.d.). What is Ejs , What is the use of EJS? Stackoverflow. Geraadpleegd op 10 april 2021, van https://stackoverflow.com/questions/64144316/what-is-ejs-what-is-the-use-of-ejs
