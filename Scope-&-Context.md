@@ -1,4 +1,4 @@
-### Scope
+## Scope
 Een belangrijk idee in programming is "scope". Scope definieert waar variabelen kunnen worden geopend of waarnaar kan worden verwezen. Sommige variabelen kunnen van overal geopend worden, andere variabelen wellicht alleen in een bepaalde specifieke context. 
 
 **Analogie**
@@ -35,12 +35,12 @@ console.log(a + b); // error
 
 
 
-### Context
+## Context
 
 
 
 
-## Bronnen
+### Bronnen
 Scope. (z.d.). Codeacedemy. Geraadpleegd op 18 mei 2021, van https://www.codecademy.com/courses/introduction-to-javascript/lessons/scope/exercises/scope
 
 JavaScript Variable Scope (with Examples). (z.d.). Programiz. Geraadpleegd op 18 mei 2021, van https://www.programiz.com/javascript/variable-scope
