@@ -3,8 +3,6 @@ Een template engine is een programma dat een template kan compileren (iets van e
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/TempEngWeb016.svg/245px-TempEngWeb016.svg.png)
 
-(Bron: https://www.sitepoint.com/a-beginners-guide-to-pug/)
-
 Hierdoor kan je elementen van statische pagina's hergebruiken, terwijl je dynamische elementen definieert op basis van ingevoerged gegevens. Daarnaast maakt het het ook overzichtelijker, doordat dat deze twee gescheiden zijn.
 
 ## Voorbeelden van template engines
@@ -23,4 +21,7 @@ Hierdoor kan je elementen van statische pagina's hergebruiken, terwijl je dynami
 
 > With Handlebars, you can use nested paths while Mustache only supports simple paths. The Block Expression feature enables you to create helpers that call your template in different contexts. You can also pass literal values to helpers as arguments, including strings, numbers, boolean values, null, and undefined. According to performance tests, the current version of Handlebars (Handlebars 4) is 5 to 7 times faster than its Mustache equivalent.
 
-bron: https://www.developerdrive.com/best-javascript-templating-engines/
+### Bronnen
+A Beginner’s Guide to Pug - SitePoint. (z.d.). Https://Www.Sitepoint.Com/. Geraadpleegd op 18 mei 2021, van https://www.sitepoint.com/a-beginners-guide-to-pug/
+
+7 JavaScript Templating Engines with Code Examples - Developer Drive. (z.d.). Web Development Blog, News and Tutorials | DeveloperDrive.Com. Geraadpleegd op 18 mei 2021, van https://www.developerdrive.com/best-javascript-templating-engines/
