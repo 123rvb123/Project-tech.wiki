@@ -1,4 +1,5 @@
 ## Closure
+Closure betekent dat je global scopes kunt bereiken vanaf een local scope. Normaal kun je vanaf een local scope, variabelen niet uit de global scope halen. 
 
 ## Hoisting
 Hoisting is een JavaScript mechanise waar variabele declaraties, aan de top de code wordt geplaatst. In een local scope wordt het aan begin van de functie geplaatst, bij een global scope aan het begin van de code. Dit wordt gedaan als JavaScript je code "compiled". **Hoisting** verplaatst alleen de declaraties. var, let, const, function en class declaraties worden gehoist.
