@@ -29,3 +29,5 @@ The result of the code above is: "My cat's name is Chloe"
 
 ### Bronnen
 The Magic of Hoisting - Better Programming. (z.d.). Medium. Geraadpleegd op 18 mei 2021, van https://betterprogramming.pub/magic-of-hoisting-3fec34978fd8
+
+Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (z.d.). Https://Betterprogramming.Pub/. Geraadpleegd op 18 mei 2021, van https://developer.mozilla.org/en-US/docs/Glossary/Hoisting?retiredLocale=nl
