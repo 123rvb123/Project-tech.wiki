@@ -5,3 +5,4 @@ Passport is authenticatie-middleware voor Node.js. Passport is flexibel en modul
 ## Session
 
 ## Bronnen
+Passport. (z.d.). Passport. Geraadpleegd op 18 mei 2021, van http://www.passportjs.org/
