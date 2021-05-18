@@ -134,7 +134,7 @@ Met de querySelectorAll methode krijg je een NodeList terug met alle elementen d
 De amnier waarop een document wordt weergeven, kan beinvloed worden door opmaak. Zowel door stijlen aan knooppunten te koppelen en regels te definiëren. Er zijn veel verschillende style properties zoals kleur of weergave. JavaScript kan de stijl van een element rechtstreekcs manipuleren via de style property. 
 
 
-## APA
+## Bronnen
 
 * Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement#:%7E:text=Progressive%20enhancement%20is%20a%20strategy,Internet%20connection%20of%20the%20user.
 
