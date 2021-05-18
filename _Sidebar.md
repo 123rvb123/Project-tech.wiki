@@ -7,10 +7,6 @@
 * [Week 3 - Chapter 5](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-3)
 * [Scope & Context](https://github.com/123rvb123/Project-tech/wiki/Scope-&-Context)
 * [Closure & Hoisting](https://github.com/123rvb123/Project-tech/wiki/Closure-&-Hoisting)
-## Project 
-* Feedback
-* Progress
-* Resources
 ## Research
 * [Template Engines](https://github.com/123rvb123/Project-tech/wiki/Template-engines)
 * [Hoe werkt git?](https://github.com/123rvb123/Project-tech/wiki/Hoe-werkt-git%3F)
