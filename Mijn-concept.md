@@ -15,5 +15,8 @@ Met deze app wil ik dat mensen die fan zijn van MMA samenbrengen, en hiervan een
 
 
 ![](https://i.imgur.com/ATkP8ir.png)
-bron: https://logos-world.net/ufc-logo/
+
+
+## Bron
+UFC Logo. (z.d.). The Most Famous Brands and Company Logos in the World. Geraadpleegd op 18 mei 2021, van https://logos-world.net/ufc-logo/
 
