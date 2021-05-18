@@ -1,3 +1,31 @@
-### Closure
+## Closure
 
-### Hoisting
+## Hoisting
+Hoisting is een JavaScript mechanise waar variabele declaraties, aan de top de code wordt geplaatst. In een local scope wordt het aan begin van de functie geplaatst, bij een global scope aan het begin van de code. Dit wordt gedaan als JavaScript je code "compiled". **Hoisting** verplaatst alleen de declaraties. var, let, const, function en class declaraties worden gehoist.
+
+Voorbeeld in code: 
+```
+function catName(name) {
+  console.log("My cat's name is " + name);
+}
+
+catName("Tiger");
+
+/*
+The result of the code above is: "My cat's name is Tiger"
+*/
+```
+
+```
+catName("Chloe");
+
+function catName(name) {
+  console.log("My cat's name is " + name);
+}
+/*
+The result of the code above is: "My cat's name is Chloe"
+*/
+```
+
+### Bronnen
+The Magic of Hoisting - Better Programming. (z.d.). Medium. Geraadpleegd op 18 mei 2021, van https://betterprogramming.pub/magic-of-hoisting-3fec34978fd8
