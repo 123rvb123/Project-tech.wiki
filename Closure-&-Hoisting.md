@@ -15,6 +15,31 @@ var myFunc = makeFunc();
 myFunc();
 ```
 
+Een ander voorbeeld: (De functies toegewezen aan document.onclick en displayValOfBlack zijn closures. Ze refereren beide naar "black", maar de variable is buiten de functie. Dit komt doordat "black" lokaal is naar de scope waar de functie was gedefinieerd. Daardoor is deze behouden.)
+```
+var setKeyPress = function(callback) {
+    document.onkeypress = callback;
+};
+
+var initialize = function() {
+    var black = false;
+
+    document.onclick = function() {
+        black = !black;
+        document.body.style.backgroundColor = black ? "#000000" : "transparent";
+    }
+
+    var displayValOfBlack = function() {
+        alert(black);
+    }
+
+    setKeyPress(displayValOfBlack);
+};
+
+initialize();
+```
+
+
 ## Hoisting
 Hoisting is een JavaScript mechanise waar variabele declaraties, aan de top de code wordt geplaatst. In een local scope wordt het aan begin van de functie geplaatst, bij een global scope aan het begin van de code. Dit wordt gedaan als JavaScript je code "compiled". **Hoisting** verplaatst alleen de declaraties. var, let, const, function en class declaraties worden gehoist.
 
