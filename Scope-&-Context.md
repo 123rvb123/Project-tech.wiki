@@ -44,3 +44,5 @@ Context kan worden gedefinieerd als alle relevante informatie die een ontwikkela
 Scope. (z.d.). Codeacedemy. Geraadpleegd op 18 mei 2021, van https://www.codecademy.com/courses/introduction-to-javascript/lessons/scope/exercises/scope
 
 JavaScript Variable Scope (with Examples). (z.d.). Programiz. Geraadpleegd op 18 mei 2021, van https://www.programiz.com/javascript/variable-scope
+
+Context. (z.d.). https://dl.acm.org/. Geraadpleegd op 18 mei 2021, van https://dl.acm.org/doi/10.1145/3195836.3195861
