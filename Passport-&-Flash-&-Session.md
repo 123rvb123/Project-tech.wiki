@@ -4,7 +4,7 @@
 Passport is authenticatie-middleware voor Node.js. Passport is flexibel en modulair en kan worden toegevoegd aan elke op Express gebaseerde web toepassing. Een uitgebreide set strategieën ondersteunt authenticatie met een gebruikersnaam en wachtwoord, Facebook, Twitter en meerdere social media platforms. Er zijn in totaal 520 strategieën waar gebruik van gemaakt kan worden. [Hier](http://www.passportjs.org/packages/) zijn al deze strategieën te vinden. 
 
 ## Flash
-Flash 
+De flash module node node.js geven developers toestemming een bericht te sturen wanneer een gebruiker "geredirect" wordt naar een gespecificeerde webpagina. Een voorbeeld hiervan is wanneer een gebruiker in of uitlogt op haar account, er een bericht "geflashed" wordt, dat aangeeft of de authenticatie succesvol gelukt is. 
 
 ## Session
 
