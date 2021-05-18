@@ -17,3 +17,5 @@ Wanneer u de gegevens van een gebruiker beheert, wilt u zijn gegevens behouden, 
 Passport. (z.d.). Passport. Geraadpleegd op 18 mei 2021, van http://www.passportjs.org/
 
 How to Display Flash Messages using connect-flash Module in Node.js ? (z.d.). GeeksforGeeks. Geraadpleegd op 18 mei 2021, van https://www.geeksforgeeks.org/how-to-display-flash-messages-using-connect-flash-module-in-node-js/
+
+The Basics of Express Sessions and Why To Use it. - Ali Alhaddad. (z.d.). Medium. Geraadpleegd op 19 mei 2021, van https://alialhaddad.medium.com/the-basics-of-express-sessions-and-why-to-use-it-4acf0b0cbaf1
