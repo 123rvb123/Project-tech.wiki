@@ -4,7 +4,7 @@ Een belangrijk idee in programming is "scope". Scope definieert waar variabelen 
 **Analogie**
 Je kan scope zien als het uizicht dat je hebt op de hemel. Iedereen die op de aarde leeft, is in de globale scope van de sterren. De sterren zijn globaal te zien, maar als je in een stad leeft zie je misschien de rivieren of skyline. De rivier en de skyline zijn alleen te zien lokaal in je stad, maar je kan nog steeds de sterren globaal zien. 
 
-![Nightsky](https://i.imgur.com/bJGr3dz.png)
+![Nightsky](https://i.imgur.com/Foric6P.png)
 
 ### Context
 
