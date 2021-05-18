@@ -36,7 +36,7 @@ console.log(a + b); // error
 
 
 ## Context
-
+Context kan worden gedefinieerd als alle relevante informatie die een ontwikkelaar nodig heeft om een taak te voltooien. Context bevat informatie uit verschillende bronnen. Programmeurs kunnen deze informatie interpreteren op verschillende manieren, dit wordt allemaal gebaseerd op hun programmeerdoelen. 
 
 
 
