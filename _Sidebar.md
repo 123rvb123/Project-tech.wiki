@@ -15,6 +15,8 @@
 * [Template Engines](https://github.com/123rvb123/Project-tech/wiki/Template-engines)
 * [Hoe werkt git?](https://github.com/123rvb123/Project-tech/wiki/Hoe-werkt-git%3F)
 * [EJS](https://github.com/123rvb123/Project-tech/wiki/EJS)
+* [Express & Bcrypt](https://github.com/123rvb123/Project-tech/wiki/Express-&-Bcrypt)
+* [Passport & Flash & Session](https://github.com/123rvb123/Project-tech/wiki/Passport-&-Flash-&-Session)
 ## Concept
 * [Job stories & gekozen job story](https://github.com/123rvb123/Project-tech/wiki/Job-stories)
 * [Requirement list](https://github.com/123rvb123/Project-tech/wiki/Requirement-list---job-story)
