@@ -6,6 +6,33 @@ Je kan scope zien als het uizicht dat je hebt op de hemel. Iedereen die op de aa
 
 ![Nightsky](https://i.imgur.com/Foric6P.png)
 
+Voorbeeld van global scope in code: (a is hier een globale variabel, het kan overal in het programma gebruikt worden.)
+```// program to print a text 
+let a = "hello";
+
+function greet () {
+    console.log(a);
+}
+
+greet(); // hello`
+```
+Voorbeeld van local scope in code: (a is hier een globale variabel, en b een lokale variabel. b kan alleen gebruikt worden in de functie "greet".
+```
+// program showing local scope of a variable
+let a = "hello";
+
+function greet() {
+    let b = "World"
+    console.log(a + b);
+}
+
+greet();
+console.log(a + b); // error
+```
+
+
+***
+
 
 
 ### Context
@@ -15,3 +42,5 @@ Je kan scope zien als het uizicht dat je hebt op de hemel. Iedereen die op de aa
 
 ## Bronnen
 Scope. (z.d.). Codeacedemy. Geraadpleegd op 18 mei 2021, van https://www.codecademy.com/courses/introduction-to-javascript/lessons/scope/exercises/scope
+
+JavaScript Variable Scope (with Examples). (z.d.). Programiz. Geraadpleegd op 18 mei 2021, van https://www.programiz.com/javascript/variable-scope
