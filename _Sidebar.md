@@ -1,6 +1,3 @@
-
-## Backend
-* Version Control
 ## Frontend
 * [Week 1 - Chapter 4, 13, 14](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2---week-1)
 * [Week 2 - Chapter 15, 18](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-2)
