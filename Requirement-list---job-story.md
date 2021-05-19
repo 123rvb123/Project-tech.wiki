@@ -11,6 +11,8 @@ Gebruikerseisen:
 Gekozen gebruikerseis:
 * **De gebruiker kan een account aanmaken**
 
+![Checklist image](https://i.imgur.com/SJJY4Rk.png)
+
 Ontwerpeisen:
 * Desktop design
 * Heeft te maken met de doelgroep
@@ -22,6 +24,9 @@ Ontwerpeisen:
 * De gebruikersdata moet op een veilige locatie staan
 * De gebruiker moet een veilige verbinding hebben
 * De pagina's moeten goed verbonden zijn met elkaar
+
+### Bronnen
+Checklist. (z.d.). designkantoormeubilair.nl. Geraadpleegd op 19 mei 2021, van https://www.designkantoormeubilair.nl/blog/wp-content/uploads/2019/12/handige_checklist_zo_organiseert_u_een_herinrichting_op_kantoor.jpg
 
 
 
