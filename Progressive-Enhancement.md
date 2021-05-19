@@ -16,7 +16,7 @@ Mijn applicatie met css:
 ![Met css](https://i.imgur.com/AtNEJH8.png)
 
 Mijn Applicatie zonder css: 
-https://i.imgur.com/UqC7AXB.png
+![Zonder css](https://i.imgur.com/UqC7AXB.png)
 
 ### Bronnen
 What is Progressive Enhancement and Why Should You Care? (z.d.). Shopify. Geraadpleegd op 19 mei 2021, van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
