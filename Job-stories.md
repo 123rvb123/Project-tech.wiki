@@ -16,6 +16,10 @@ Om mensen te vinden met dezelfde interesse, moet je natuurlijk een account aan k
 
 Bij een functie als een account aanmaken, komt meer kijken dan dat ik dacht. Ik heb hier een requirement list voor gemaakt die [hier](https://github.com/123rvb123/Project-tech/wiki/Requirement-list---job-story) te zien is. 
 
+
+***
+
+
 Dit gaat een goede uitdaging voor mij worden, omdat ik nooit eerder in de backend gedoken ben. Wel vind ik het erg interessant om erachter te komen hoe het maken van een account en inloggen etc werkt, omdat ik dit eigenlijk dagelijks gebruik en vaker gemaakt heb. Daarom denk ik dat dit een leuk project voor mij is. 
 
 ![creating image](https://i.imgur.com/QPw5uSM.png)
