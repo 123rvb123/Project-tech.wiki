@@ -2,6 +2,7 @@
 * [Week 1 - Chapter 4, 13, 14](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2---week-1)
 * [Week 2 - Chapter 15, 18](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-2)
 * [Week 3 - Chapter 5](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-3)
+* [Progressive Enhancement](https://github.com/123rvb123/Project-tech/wiki/Progressive-Enhancement)
 * [Scope & Context](https://github.com/123rvb123/Project-tech/wiki/Scope-&-Context)
 * [Closure & Hoisting](https://github.com/123rvb123/Project-tech/wiki/Closure-&-Hoisting)
 ## Research
