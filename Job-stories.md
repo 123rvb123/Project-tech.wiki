@@ -13,4 +13,4 @@ Dit is de story die ik ga uitwerken:
 
 Om mensen te vinden met dezelfde interesse, moet je natuurlijk een account aan kunnen maken. Dit is een essentieel onderdeel. Door een account te hebben kun je profielen van andere mensen zien, en hun interesses qua vechters in MMA. 
 
-Bij een functie als een account aanmaken, komt meer kijken dan dat ik dacht. Ik heb hier een requirement list voor gemaakt die [Link naar requirement list](https://github.com/123rvb123/Project-tech/wiki/Requirement-list---job-story) te zien is. 
+Bij een functie als een account aanmaken, komt meer kijken dan dat ik dacht. Ik heb hier een requirement list voor gemaakt die [hier](https://github.com/123rvb123/Project-tech/wiki/Requirement-list---job-story) te zien is. 
