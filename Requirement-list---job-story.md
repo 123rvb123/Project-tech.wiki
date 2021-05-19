@@ -20,7 +20,7 @@ Ontwerpeisen:
 * Gebruiker kan inloggen
 * Gebruiker kan uitloggen
 * Gebruiker heeft een eigen profielpagina
-* Wachtwoord moet aan criteria voldoen
+* Wachtwoord moet aan bepaalde criteria voldoen
 * De gebruikersdata moet op een veilige locatie staan
 * De gebruiker moet een veilige verbinding hebben
 * De pagina's moeten goed verbonden zijn met elkaar
