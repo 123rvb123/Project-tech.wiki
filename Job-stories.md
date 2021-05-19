@@ -8,4 +8,7 @@
 
 
 ## Gekozen job story
-Wanneer ik een sport kijk, wil ik mensen ontmoeten met dezelfde interesse, zodat wij samen kunnen discussiëren over deze sport.
+Dit is de story die ik ga uitwerken:
+**Wanneer ik een sport kijk, wil ik mensen ontmoeten met dezelfde interesse, zodat wij samen kunnen discussiëren over deze sport.**
+
+Om mensen te vinden met dezelfde interesse, moet je natuurlijk een account aan kunnen maken. Dit is een essentieel onderdeel. Door een account te hebben kun je profielen van andere mensen zien, en hun interesses qua vechters in MMA. 
