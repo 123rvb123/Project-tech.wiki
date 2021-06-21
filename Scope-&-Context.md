@@ -36,7 +36,13 @@ console.log(species);
 transform();
 console.log(species);
 ```
-
+```
+**Output**
+human
+werewolf
+human
+```
+In dit voorbeeld is de local variable functiegericht. Variabelen die zijn gedeclareerd met het var-sleutelwoord, zijn altijd function-scoped, wat betekent dat ze functies herkennen als een afzonderlijk bereik. Deze variabele met een lokaal bereik is daarom niet toegankelijk vanuit de global scope.
 
 
 
