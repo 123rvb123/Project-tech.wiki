@@ -65,7 +65,7 @@ console.log(myName);
 var myName = ‘Sunil’;
 ```
 
-Zoals ik al had vermeld, worden variabelen naar de bovenkant van hun Scope verplaatst wanneer uw JavaScript tijdens runtime compileert (wat - als we het gebruik van NodeJS uitsluiten - op een heel basaal niveau gewoon betekent dat uw webpagina wordt geladen). Een belangrijk ding om op te merken is echter dat het enige dat naar de top wordt verplaatst, de variabeledeclaraties zijn, niet de werkelijke waarde die aan de variabele wordt gegeven.
+Zoals ik al had vermeld, worden variabelen naar de bovenkant van hun Scope verplaatst wanneer je JavaScript tijdens runtime compileert (wat - als we het gebruik van NodeJS uitsluiten - wat gewoon betekent dat je webpagina wordt geladen). Een belangrijk ding om op te merken is echter dat het enige dat naar de top wordt verplaatst, de variabele declaraties zijn, niet de werkelijke waarde die aan de variabele wordt gegeven.
 
 Om een beter beeld te krijgen wat ik bedoel, leg ik het nog even extra uit. Als we een stuk code hadden en laten we zeggen dat we op regel 10 var myName = 'Sunil' hadden, wanneer het JavaScript wordt gecompileerd, zou var myName naar de top van zijn bereik worden verplaatst, terwijl myName = 'Sunil' zou op regel 10 blijven (of mogelijk nu op regel 11 als var myName naar regel 1 werd gehoist).
 
@@ -87,7 +87,7 @@ hey();
 var myName = 'Sunil';
 ```
 
-De hey () functieaanroep retourneert nog steeds ongedefinieerd, omdat de JavaScript-interpreter in feite tijdens runtime compileert naar het volgende:
+De hey () functieaanroep retourneert nog steeds undefined, omdat de JavaScript-interpreter in feite tijdens runtime compileert naar het volgende:
 ```
 function hey() {
 console.log('hey ' + myName);
@@ -103,13 +103,34 @@ Het concept van hoisting is de reden waarom je soms de code van andere mensen te
 
 De declaraties let, var, const en function zijn ook hoisted. Het verschil tussen var-, let- en const-declaraties is hun initialisatie - in duidelijke bewoordingen betekent dit simpelweg de waarde die ze in het begin hebben gekregen.
 
-Instanties van var en let kunnen worden geïnitialiseerd zonder een waarde, terwijl const een referentiefout genereert als u probeert er een te declareren zonder er tegelijkertijd een waarde aan toe te kennen. Dus const myName = 'Sunil' zou werken, maar const myName; myName = 'Sunil'; zou niet werken. Met var en let kunt u proberen een var-waarde te gebruiken voordat deze is toegewezen en deze zou ongedefinieerd retourneren. Als u echter hetzelfde deed met let, zou u een referentiefout krijgen.
+Instanties van var en let kunnen worden geïnitialiseerd zonder een waarde, terwijl const een referentiefout genereert als u probeert er een te declareren zonder er tegelijkertijd een waarde aan toe te kennen. Dus 
+```
+const myName = 'Sunil'
+``` 
+zou werken, maar 
+```
+const myName; myName = 'Sunil';
+```
+zou niet werken. Met var en let kun je proberen een var-waarde te gebruiken voordat deze is toegewezen en deze zou undefined retourneren. Als je echter hetzelfde deed met let, zou je een referentiefout krijgen.
 
-Tussen let en const zijn er wel verschillen als we praten over Hoisting. Als je een var op het hoogste niveau (globaal niveau) maakt, zou het een eigenschap op het globale object creëren - in het geval van een browser is dit waarschijnlijk het window-object. Dus het maken van var myName = 'Sunil'; kan ook worden geraadpleegd door window.myName aan te roepen.
-Als je echter hebt geschreven let newName = 'Sunny'; dit zou niet toegankelijk zijn in het globale window-object - daarom zou je window.newName niet kunnen gebruiken als een verwijzing naar 'Sunny'.
+Tussen let en const zijn er wel verschillen als we praten over Hoisting. Als je een var op het hoogste niveau (globaal niveau) maakt, zou het een eigenschap op het globale object creëren - in het geval van een browser is dit waarschijnlijk het window-object. Dus het maken van 
+```
+var myName = 'Sunil';
+``` 
+kan ook worden geraadpleegd door 
+```
+window.myName
+```
+aan te roepen.
+
+Als je echter hebt geschreven 
+```
+let newName = 'Sunny';
+``` 
+dit zou niet toegankelijk zijn in het globale window-object - daarom zou je window.newName niet kunnen gebruiken als een verwijzing naar 'Sunny'.
 
 Declaraties gemaakt met var zijn toegankelijk van buiten hun oorspronkelijke bereik, terwijl declaraties gemaakt met let en const dat niet zijn.
-Zoals we in het onderstaande voorbeeld kunnen zien, retourneren declaraties gemaakt met var ongedefinieerd, terwijl declaraties gemaakt met let en const fouten retourneren. Zie het voorbeeld hieronder: 
+Zoals we in het onderstaande voorbeeld kunnen zien, retourneren declaraties gemaakt met var undefined, terwijl declaraties gemaakt met let en const fouten retourneren. Zie het voorbeeld hieronder: 
 
 ```
  console.log(‘1a’, myName1); // undefined
