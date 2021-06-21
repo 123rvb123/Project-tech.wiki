@@ -111,7 +111,65 @@ Met deze twee methoden kun je de functie in elke gewenste context uitvoeren.
 * Apply laat je de functie aanroepen met argumenten als een array, terwijl call vereist dat de parameters expliciet worden vermeld.
 
 ### Arrow functions (ES6)
-Arrow functions  werden geïntroduceerd als een functie in ES6. Ze kunnen worden beschouwd als een zeer handig hulpmiddel. U moet echter weten dat pijlfuncties qua context anders werken dan reguliere functies. Laten we kijken.
+Arrow functions  werden geïntroduceerd als een functie in ES6. Ze kunnen worden beschouwd als een zeer handig hulpmiddel. Je moet echter weten dat arrow functions context anders werken dan reguliere functies. Hieronder een voorbeeld
+```
+var foo = (() => this);
+console.log(foo() === window); 
+// => True
+```
+
+Wanneer we arrow functions gebruiken, behoudt dit de waarde van de omsluitende lexicale context.
+
+```
+
+var obj = {method: () => this};
+
+var sec_obj = {
+  method: function() {
+    return this;
+  }
+};
+
+console.log(obj.method() === obj);
+// => False
+console.log(obj.method() === window);
+// => True
+console.log(sec_obj.method() === sec_obj);
+// => True
+```
+Let op het verschil tussen de pijl en de reguliere functie. Met een pijlfunctie bevinden we ons in een venstercontext.
+We kunnen stellen dat:
+```
+x => this.y equals function (x) { return this.y }.bind(this)
+```
+De pijlfunctie heeft altijd "this" en kan dus niet als constructor worden gebruikt. Dit laatste voorbeeld laat het verschil zien
+```
+var a = "global";
+
+var obj = {
+ method: function () {
+   return {
+     a: "inside method",
+     normal: function() {
+       return this.a;
+     },
+     arrowFunction: () => this.a
+   };
+ },
+ a: "inside obj"
+};
+
+console.log(obj.method().normal());
+// => inside method
+console.log(obj.method().arrowFunction());
+// => inside obj
+```
+Als je eenmaal het verschil weet tussen de functie dynamisch en de lexicale "this", denk dan twee keer na voordat je een nieuwe functie declareert. Als het wordt aangeroepen als een methode, gebruik dan de dynamische "this". Als het wordt aangeroepen als een subroutine, gebruik dan de lexicale "this".
+
+
+
+
+
 
 ### Bronnen
 Scope. (z.d.). Codeacedemy. Geraadpleegd op 18 mei 2021, van https://www.codecademy.com/courses/introduction-to-javascript/lessons/scope/exercises/scope
