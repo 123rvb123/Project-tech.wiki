@@ -82,10 +82,36 @@ console.log(fy());
 "this" wordt bepaald door hoe een functie wordt aangeroepen. Zoals je kunt zien, zijn alle bovenstaande functies in een globale context aangeroepen.
 
 ### Call, apply, bind
+Deze methoden stellen ons in staat om elke functie in elke gewenste context uit te voeren. Hieronder een voorbeeld hiervan in werking:
 
+```
+var bar = "xo xo";
 
+var foo = {
+    bar: "lorem ipsum"
+};
 
+function test () {
+    return this.bar;
+}
 
+console.log(test());
+// => xo xo
+console.log(test.call(foo)); 
+// => lorem ipsum
+console.log(test.apply(foo));
+// => lorem ipsum
+```
+* _xo xo_  — We called test in a global context.
+* _lorem ipsum_ — By using call, we call the test in context of foo.
+* _lorem ipsum_ — By using apply, we call the test in context of foo.
+
+Met deze twee methoden kun je de functie in elke gewenste context uitvoeren.
+
+* Apply laat je de functie aanroepen met argumenten als een array, terwijl call vereist dat de parameters expliciet worden vermeld.
+
+### Arrow functions (ES6)
+Arrow functions  werden geïntroduceerd als een functie in ES6. Ze kunnen worden beschouwd als een zeer handig hulpmiddel. U moet echter weten dat pijlfuncties qua context anders werken dan reguliere functies. Laten we kijken.
 
 ### Bronnen
 Scope. (z.d.). Codeacedemy. Geraadpleegd op 18 mei 2021, van https://www.codecademy.com/courses/introduction-to-javascript/lessons/scope/exercises/scope
