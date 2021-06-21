@@ -44,6 +44,57 @@ human
 ```
 In dit voorbeeld is de local variable functiegericht. Variabelen die zijn gedeclareerd met het var-sleutelwoord, zijn altijd function-scoped, wat betekent dat ze functies herkennen als een afzonderlijk bereik. Deze variabele met een lokaal bereik is daarom niet toegankelijk vanuit de global scope.
 
+De nieuwe let en const zijn echter block-scoped. Dit betekent dat er een nieuwe, local scope wordt gemaakt van elk soort blok, inclusief functieblokken, if-instructies en for- en while-loops.
+
+Hieronder is het verschil te zien tussen function en block-scoped variabelen. Hieronder wordt een nieuwe variabele in een if-block toegewezen met let.
+
+```
+var fullMoon = true;
+
+// Initialize a global variable
+let species = "human";
+
+if (fullMoon) {
+  // Initialize a block-scoped variable
+  let species = "werewolf";
+  console.log(`It is a full moon. Lupin is currently a ${species}.`);
+}
+
+console.log(`It is not a full moon. Lupin is currently a ${species}.`);
+```
+```
+**Output**
+It is a full moon. Lupin is currently a werewolf.
+It is not a full moon. Lupin is currently a human.
+```
+
+In dit voorbeeld heeft de variabele species een waarde globally (human) en een andere waarde locally (werewolf). Als we var zouden gebruiken, zou er een ander resultaat zijn.
+```
+// Use var to initialize a variable
+var species = "human";
+
+if (fullMoon) {
+  // Attempt to create a new variable in a block
+  var species = "werewolf";
+  console.log(`It is a full moon. Lupin is currently a ${species}.`);
+}
+
+console.log(`It is not a full moon. Lupin is currently a ${species}.`);
+```
+```
+**Output**
+It is a full moon. Lupin is currently a werewolf.
+It is not a full moon. Lupin is currently a werewolf.
+```
+
+In het resultaat van dit voorbeeld eindigen zowel de global variable als de variabele met het bereik van het blok met dezelfde waarde, werewolf. Dit komt omdat in plaats van een nieuwe local variable te maken met var, je dezelfde variabele opnieuw toewijst in hetzelfde bereik. var herkent niet of het deel uitmaakt van een ander, nieuw bereik. Het wordt over het algemeen aanbevolen dat u variabelen declareert die een block-scoped hebben, omdat ze code produceren die minder waarschijnlijk onbedoeld variabele waarden overschrijft.
+
+
+
+
+
+
+
 
 
 ***
