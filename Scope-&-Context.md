@@ -39,6 +39,49 @@ console.log(a + b); // error
 ## Context
 Context kan worden gedefinieerd als alle relevante informatie die een ontwikkelaar nodig heeft om een taak te voltooien. Context bevat informatie uit verschillende bronnen. Programmeurs kunnen deze informatie interpreteren op verschillende manieren, dit wordt allemaal gebaseerd op hun programmeerdoelen. 
 
+**This** is erg contextueel. Wat denk je als iemand zegt "This is very worrying"? Aan het begin van het gesprek, zonder context heb je geen idee waar het over gaat. Waarschijnlijk ga je dit in verbrand brengen met iets in de buurt. 
+
+### Globale context
+
+Dit gebeurd erg veel in de browser. Onze browser doet zijn best om te begrijpen wat "this" inhoudt. In dit voorbeeld hieronder doet de browser zijn best om "this" te begrijpen op een global object, window. Buiten een functie in een globale context, verwijst "this" naar de globale context (window object).
+
+```
+var a = 15;
+console.log(this.a);
+// => 15
+console.log(window.a);
+// => 15
+```
+
+### Functie context
+Een ander voorbeeld is wanneer je zegt "My mom turned blue, this is very worrying". We hebben "this" in de zin gebruikt, dus we weten wat dit betekent, maar we kunnen het ook in verschillende zinnen gebruiken. Bijvoorbeeld: "A hurricane is coming, this is very worrying." Hetzelfde "this", maar een andere context en een heel andere betekenis.
+
+Context in javascript is gerelateerd naar objecten. "This" verwijst naar het object binnen de functie die uitgevoerd wordt. Hieronder een voorbeeld 
+```
+var a = 20;
+
+function gx () {
+    return this;
+}
+
+function fx () {
+    return this.a;
+}
+
+function fy () {
+    return window.a;
+}
+
+console.log(gx() === window);
+// => True
+console.log(fx());
+// => 20
+console.log(fy());
+// => 20
+```
+"this" wordt bepaald door hoe een functie wordt aangeroepen. Zoals je kunt zien, zijn alle bovenstaande functies in een globale context aangeroepen.
+
+
 
 
 ### Bronnen
