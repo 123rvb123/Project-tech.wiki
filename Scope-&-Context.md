@@ -7,29 +7,37 @@ Je kan scope zien als het uizicht dat je hebt op de hemel. Iedereen die op de aa
 
 ![Nightsky](https://i.imgur.com/Foric6P.png)
 
-Voorbeeld van global scope in code: (a is hier een globale variabel, het kan overal in het programma gebruikt worden.)
-```// program to print a text 
-let a = "hello";
+Er zijn 2 type scopes:
+* _Global variables_ zijn die gedeclareerd buiten een blok
+* _Local variables_ zijn die gedeclareerd in een blok
 
-function greet () {
-    console.log(a);
+In het voorbeeld hieronder, maken we een global variable.
+```
+// Initialize a global variable
+var creature = "wolf";
+```
+
+Variabelen kunnen opnieuw worden toegewezen. Met behulp van een local scope kunnen we nieuwe variabelen maken met dezelfde naam als een variabele in een buitenste bereik zonder de oorspronkelijke waarde te wijzigen of opnieuw toe te wijzen.
+
+In het onderstaande voorbeeld maken we een global species variable. Binnen de functie is een local variable met dezelfde naam. Door ze naar de console te sturen, kunnen we zien hoe de waarde van de variabele verschilt, afhankelijk van het bereik, en de oorspronkelijke waarde wordt niet gewijzigd.
+
+```
+// Initialize a global variable
+var species = "human";
+
+function transform() {
+  // Initialize a local, function-scoped variable
+  var species = "werewolf";
+  console.log(species);
 }
 
-greet(); // hello`
+// Log the global and local variable
+console.log(species);
+transform();
+console.log(species);
 ```
-Voorbeeld van local scope in code: (a is hier een globale variabel, en b een lokale variabel. b kan alleen gebruikt worden in de functie "greet".
-```
-// program showing local scope of a variable
-let a = "hello";
 
-function greet() {
-    let b = "World"
-    console.log(a + b);
-}
 
-greet();
-console.log(a + b); // error
-```
 
 
 ***
