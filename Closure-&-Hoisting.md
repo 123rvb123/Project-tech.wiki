@@ -26,7 +26,7 @@ In het voorbeeld zie je twee functies.
 
 De scope van de variabele "b" heeft alleen toegang tot de "outer" functie en de scope  van de variabele "a" heeft alleen toegang tot de "inner" functie.
 
-De "inner" functie heeft toegang tot de variabelen van de omsluitende functies vanwege closueres in Javascript. Met andere woorden, de innerlijke functie behoudt de scoopketen van de omsluitende functie op het moment dat de omsluitende functie werd uitgevoerd, en heeft dus toegang tot de variabelen van de omsluitende functie.
+De "inner" functie heeft toegang tot de variabelen van de omsluitende functies vanwege closures in Javascript. Met andere woorden, de innerlijke functie behoudt de scoopketen van de omsluitende functie op het moment dat de omsluitende functie werd uitgevoerd, en heeft dus toegang tot de variabelen van de omsluitende functie.
 
 In het voorbeeld had de inner functie de waarde van b=10 behouden toen de outer() functie werd uitgevoerd, en bleef deze behouden (sluiten).
 Het verwijst nu naar zijn scope-keten en merkt op dat het de waarde van variabele b binnen zijn scope-keten heeft, aangezien het de waarde van b in een afsluiting had omsloten op het punt waarop de buitenste functie was uitgevoerd.
