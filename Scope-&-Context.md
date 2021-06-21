@@ -81,6 +81,9 @@ console.log(fy());
 ```
 "this" wordt bepaald door hoe een functie wordt aangeroepen. Zoals je kunt zien, zijn alle bovenstaande functies in een globale context aangeroepen.
 
+### Call, apply, bind
+
+
 
 
 
