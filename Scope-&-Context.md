@@ -177,3 +177,7 @@ Scope. (z.d.). Codeacedemy. Geraadpleegd op 18 mei 2021, van https://www.codecad
 JavaScript Variable Scope (with Examples). (z.d.). Programiz. Geraadpleegd op 18 mei 2021, van https://www.programiz.com/javascript/variable-scope
 
 Context. (z.d.). https://dl.acm.org/. Geraadpleegd op 18 mei 2021, van https://dl.acm.org/doi/10.1145/3195836.3195861
+
+Witkowski, M. (2017, 6 oktober). The many faces of `this` in javascript - Pragmatists. Medium. https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
+
+
