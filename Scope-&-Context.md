@@ -245,4 +245,6 @@ Context. (z.d.). https://dl.acm.org/. Geraadpleegd op 18 mei 2021, van https://d
 
 Witkowski, M. (2017, 6 oktober). The many faces of `this` in javascript - Pragmatists. Medium. https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
 
+Understanding Variables, Scope, and Hoisting in JavaScript. (2021, 8 juni). DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
+
 
