@@ -49,8 +49,9 @@ console.dir(X); //use console.dir() instead of console.log()
 
 ```
 
-Als je dit checkt in je Inspect dan krijg je dit te zien:
-Foto:
+Wanneer je dit bekijkt in inspect element, kan je het element uitvouwen om het closure element te zien. Je kan hier zien dat de value van b 10 is, en is bewaard in de closure, zelfs als de outer() function klaar is met uitvoeren.
+
+![Inspect element](https://miro.medium.com/max/825/1*WB0SdempUbLxhVLMS2DvDA.png)
 
 
 ## Hoisting
